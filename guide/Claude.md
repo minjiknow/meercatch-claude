@@ -18,16 +18,15 @@
     - Mobile: 380px
     - Tablet: 860px
     - Desktop: 콘텐츠 영역 고정 너비 520px / 380px (배경은 100% 채움)
-- media query는 min-width 기준 사용
+- media query는 width 기준 사용
 
-## 전체 파일 구조
+## 전체 폴더 구조
 
 - assets
     - images
     - icons
     - css
-    - js
-    - jquery
+    - font
 - components
 - layout
 - pages
@@ -38,8 +37,8 @@
 
     /components/컴포넌트명/
 
-              index.jsx
-              style.css
+        index.jsx
+        style.css
 
 - 공통 경로
   /assets/css/common.css

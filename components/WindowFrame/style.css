@@ -1,0 +1,55 @@
+.windowFrame {
+  background: var(--color-white);
+  border-radius: var(--border-radius-8);
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.14);
+  overflow: hidden;
+  width: 380px;
+  max-width: 100%;
+}
+
+.windowFrame.is-md {
+  width: 520px;
+}
+
+.windowFrame.is-md .windowFrame-body {
+  min-height: 520px;
+}
+
+/* ── 타이틀바 ── */
+.windowFrame-titleBar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-6);
+  padding: 0 var(--spacing-12);
+  background: #dfe5f1;
+  border-bottom: 1px solid #d1d8e5;
+  height: 36px;
+}
+
+.windowFrame-appIcon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.windowFrame-version {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-regular);
+}
+
+.windowFrame-versionLabel {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-regular);
+  color: var(--gray-800);
+}
+
+.windowFrame-versionStep {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-regular);
+  color: var(--gray-600);
+}
+
+/* ── 바디 ── */
+.windowFrame-body {
+  overflow: hidden;
+}

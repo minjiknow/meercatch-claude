@@ -1,0 +1,82 @@
+.modeBody {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 520px;
+  background: #e2edf8;
+}
+
+.modeCards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-12);
+  padding: var(--spacing-16);
+}
+
+.modeCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-8);
+  padding: var(--spacing-24) var(--spacing-16);
+  border: 1.5px solid transparent;
+  border-radius: var(--border-radius-8);
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  text-align: center;
+}
+.modeCard:hover {
+  border-color: var(--secondary-500);
+  background: rgba(255, 255, 255, 0.86);
+}
+.modeCard.is-selected {
+  border-color: var(--secondary-500);
+  background: var(--color-white);
+}
+
+.modeCard-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 54px;
+  border-radius: 12px;
+  background: var(--gray-400);
+  transition: background 0.15s;
+}
+
+.modeCard-icon img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.modeCard.is-selected .modeCard-icon {
+  background: var(--secondary-500);
+}
+
+.modeCard-label {
+  font-size: var(--font-primary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-900);
+  line-height: var(--line-height-120);
+}
+
+.modeCard-desc {
+  font-size: var(--font-small);
+  color: var(--gray-600);
+  line-height: var(--line-height-140);
+}
+
+.modeFooter {
+  margin-top: auto;
+  padding: 0 var(--spacing-16) var(--spacing-16);
+  padding-top: var(--spacing-12);
+}
+
+@media (max-width: 680px) {
+  .modeCards {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,45 @@
+.l-desktop {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  background: linear-gradient(180deg, #f4f7fb 0%, #edf2f8 100%);
+}
+
+@media (min-width: 1281px) {
+  .l-desktop {
+    background-image: url('../../assets/images/layoutbg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+}
+
+.l-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--spacing-24);
+}
+
+@media (min-width: 768px) and (max-width: 1280px) {
+  .l-center {
+    padding: 32px 24px;
+  }
+
+  .windowFrame {
+    width: min(100%, 560px) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .l-center {
+    align-items: center;
+    padding: var(--spacing-16);
+  }
+
+  .windowFrame {
+    width: 100% !important;
+    max-width: 520px;
+  }
+}

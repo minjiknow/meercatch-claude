@@ -1,0 +1,531 @@
+/* ============================================================
+   Pretendard Font
+   ============================================================ */
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-Thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-ExtraLight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../font/Pretendard-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* ============================================================
+   Design Tokens
+   ============================================================ */
+:root {
+  /* Primary */
+  --primary-500: #E23F2B;
+  --primary-rgb: 226, 63, 43;
+  --primary-300: rgba(226, 63, 43, 0.30);
+  --primary-100: rgba(226, 63, 43, 0.10);
+
+  /* Secondary */
+  --secondary-500: #0078D4;
+  --secondary-600: #0067b8;
+  --secondary-rgb: 69, 124, 225;
+  --secondary-300: rgba(69, 124, 225, 0.30);
+  --secondary-100: rgba(69, 124, 225, 0.10);
+  --secondary-20: rgba(69, 124, 225, 0.02);
+
+  /* Neutral */
+  --gray-900: #090909;
+  --gray-800: #424242;
+  --gray-700: #454545;
+  --gray-600: #999999;
+  --gray-500: #bbbbbb;
+  --gray-400: #C9CED9;
+  --gray-300: #eeeeee;
+  --gray-200: #dddddd;
+  --gray-50: #f7f7f7;
+  --gray-c50: #f9fafc;
+  --gray-c100: rgba(233, 236, 243, 0.5);
+  --gray-c200: #EDF0F6;
+
+  /* Semantic */
+  --color-success: #00a170;
+  --color-error: #E24949;
+  --color-warning: #D15E00;
+  --color-info: #E2EDF8;
+
+  /* Pure */
+  --color-red: #FF3D5B;
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  /* State colors */
+  --state1: #E2EDF8;
+  --state2: #0c8ce9;
+  --state3: #31BB48;
+  --state4: #F36D00;
+  --state5: #FF4E4E;
+  --state6: #18A3B9;
+  --state7: #9D5EEE;
+  --state8: #3A79D8;
+  --state9: #00a170;
+  --state10: #8c939d;
+
+  /* Font Size */
+  --font-xlarge: 22px;
+  --font-medium: 16px;
+  --font-primary: 14px;
+  --font-small: 12px;
+  --font-xsmall: 10px;
+
+  /* Font Weight */
+  --font-weight-thin: 100;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Line Height */
+  --line-height-100: 100%;
+  --line-height-120: 120%;
+  --line-height-140: 140%;
+  --line-height-150: 150%;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-6: 6px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+
+  /* Border Radius */
+  --border-radius-4: 4px;
+  --border-radius-8: 8px;
+  --border-radius-16: 16px;
+  --border-radius-24: 24px;
+  --border-radius-full: 100%;
+}
+
+/* ============================================================
+   Base Reset
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: var(--font-primary);
+  color: var(--gray-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* ============================================================
+   Button
+   ============================================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-6);
+  font-size: var(--font-primary);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-100);
+  border-radius: var(--border-radius-4);
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  padding: var(--spacing-8) var(--spacing-16);
+  white-space: nowrap;
+}
+
+.btn.is-primary {
+  background: var(--secondary-500);
+  color: var(--color-white);
+  border: 1px solid var(--secondary-500);
+}
+.btn.is-primary:hover {
+  background: var(--secondary-600);
+  border-color: var(--secondary-600);
+}
+.btn.is-primary:active {
+  background: var(--secondary-600);
+  border-color: var(--secondary-600);
+}
+.btn.is-primary.is-disabled,
+.btn.is-primary:disabled {
+  background: var(--gray-400);
+  border-color: var(--gray-400);
+  color: var(--color-white);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.btn.is-secondary {
+  background: var(--color-white);
+  color: var(--primary-500);
+  border: 1px solid var(--primary-500);
+}
+.btn.is-secondary:hover {
+  background: var(--primary-100);
+}
+.btn.is-secondary.is-disabled,
+.btn.is-secondary:disabled {
+  color: var(--gray-500);
+  border-color: var(--gray-300);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.btn.is-ghost {
+  background: transparent;
+  color: var(--gray-700);
+  border: 1px solid var(--gray-300);
+}
+.btn.is-ghost:hover {
+  background: var(--gray-50);
+}
+.btn.is-ghost.is-disabled,
+.btn.is-ghost:disabled {
+  color: var(--gray-500);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Button Size */
+.btn.h-sm { height: 32px; padding: 0 var(--spacing-12); font-size: var(--font-small); }
+.btn.h-md { height: 40px; padding: 0 var(--spacing-16); }
+.btn.h-lg { height: 48px; padding: 0 var(--spacing-24); font-size: var(--font-medium); }
+
+/* Button Width */
+.btn.w-full { width: 100%; }
+
+/* ============================================================
+   Input
+   ============================================================ */
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.inputLabel {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-medium);
+  color: var(--gray-800);
+  line-height: var(--line-height-140);
+}
+
+.inputLabel .is-required {
+  color: var(--color-error);
+  margin-left: 2px;
+}
+
+.inputField {
+  width: 100%;
+  height: 40px;
+  padding: 0 var(--spacing-12);
+  border: 1px solid var(--gray-300);
+  border-radius: var(--border-radius-4);
+  font-size: var(--font-primary);
+  font-family: inherit;
+  color: var(--gray-900);
+  background: var(--color-white);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.inputField::placeholder {
+  color: var(--gray-500);
+}
+.inputField:hover {
+  border-color: var(--secondary-500);
+}
+.inputField:focus {
+  border-color: var(--secondary-500);
+  box-shadow: 0 0 0 2px var(--secondary-100);
+}
+.inputField:disabled,
+.input.is-disabled .inputField {
+  background: var(--gray-50);
+  border-color: var(--gray-300);
+  color: var(--gray-500);
+  cursor: not-allowed;
+}
+.inputField[readonly],
+.input.is-readonly .inputField {
+  background: var(--gray-50);
+  border-color: var(--gray-300);
+  color: var(--gray-800);
+  cursor: default;
+}
+.input.is-error .inputField {
+  border-color: var(--color-error);
+}
+.input.is-error .inputField:focus {
+  box-shadow: 0 0 0 2px rgba(226, 73, 73, 0.12);
+}
+.input.is-success .inputField {
+  border-color: var(--color-success);
+}
+
+.inputMessage {
+  display: none;
+  font-size: var(--font-small);
+  color: var(--gray-600);
+  line-height: var(--line-height-140);
+}
+.input.is-error .inputMessage {
+  display: block;
+  color: var(--color-error);
+}
+
+/* ============================================================
+   Dropdown
+   ============================================================ */
+.dropbox {
+  position: relative;
+  width: 100%;
+}
+
+.dropbox-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 40px;
+  padding: 0 var(--spacing-12);
+  border: 1px solid var(--gray-300);
+  border-radius: var(--border-radius-4);
+  background: var(--color-white);
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.dropbox-toggle:hover {
+  border-color: var(--secondary-500);
+}
+.dropbox.is-open .dropbox-toggle {
+  border-color: var(--secondary-500);
+  box-shadow: 0 0 0 2px var(--secondary-100);
+}
+.dropbox.is-disabled .dropbox-toggle {
+  background: var(--gray-50);
+  border-color: var(--gray-300);
+  cursor: not-allowed;
+}
+
+.selected-text {
+  font-size: var(--font-primary);
+  color: var(--gray-900);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dropbox-toggle .selected-text.is-placeholder {
+  color: var(--gray-500);
+}
+
+.dropbox-arrow {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+.dropbox.is-open .dropbox-arrow {
+  transform: rotate(180deg);
+}
+
+.dropbox-option {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: var(--color-white);
+  border: 1px solid var(--gray-300);
+  border-radius: var(--border-radius-4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+  display: none;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.dropbox.is-open .dropbox-option {
+  display: block;
+}
+
+.dropbox-option li {
+  cursor: pointer;
+}
+.dropbox-option .option-text {
+  display: block;
+  width: 100%;
+  padding: var(--spacing-8) var(--spacing-12);
+  font-size: var(--font-primary);
+  color: var(--gray-900);
+  text-align: left;
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+.dropbox-option li:hover .option-text {
+  background: var(--gray-50);
+}
+.dropbox-option li.is-selected .option-text {
+  color: var(--secondary-500);
+  font-weight: var(--font-weight-medium);
+}
+
+/* ============================================================
+   Panel TitleBar Common
+   ============================================================ */
+.panelTitleBar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-6);
+  padding: 0 var(--spacing-12);
+  background: #dfe5f1;
+  border-bottom: 1px solid #d1d8e5;
+  height: 36px;
+}
+
+.panelTitleBar-appIcon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.panelTitleBar-version {
+  font-size: var(--font-small);
+  color: var(--gray-800);
+  flex: 1;
+}
+
+.panelTitleBar-closeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity 0.15s;
+}
+.panelTitleBar-closeBtn:hover {
+  opacity: 1;
+}
+.panelTitleBar-closeBtn img {
+  width: 12px;
+  height: 12px;
+}
+
+/* ============================================================
+   Page Header Common
+   ============================================================ */
+.modeHeader {
+  width: 100%;
+  padding: 20px;
+}
+
+.modeTitle {
+  font-size: var(--font-medium);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-900);
+  line-height: var(--line-height-120);
+  margin-bottom: var(--spacing-4);
+}
+
+.modeDesc {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-light);
+  color: var(--gray-700);
+  line-height: var(--line-height-140);
+}
+
+/* ============================================================
+   Loading Spinner
+   ============================================================ */
+.c-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--gray-300);
+  border-top-color: var(--primary-500);
+  border-radius: var(--border-radius-full);
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

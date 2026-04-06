@@ -6,14 +6,14 @@ Define all tokens as CSS custom properties in `:root`.
 
 ### Primary (Brand Color)
 
-- `--primary-500: #339CD5;`
-- `--primary-rgb: 51, 156, 213;`
+- `--primary-500: #E23F2B;`
+- `--primary-rgb: 226, 63, 43;`
 - `--primary-300: rgba(var(--primary-rgb), 0.30);`
 - `--primary-100: rgba(var(--primary-rgb), 0.10);`
 
 ### Secondary
 
-- `--secondary-500: #457CE1;`
+- `--secondary-500: #0078D4;`
 - `--secondary-rgb: 69,124,225;`
 - `--secondary-300: rgba(var(--secondary-rgb), 0.30);`
 - `--secondary-100: rgba(var(--secondary-rgb), 0.10);`
@@ -21,12 +21,12 @@ Define all tokens as CSS custom properties in `:root`.
 
 ### Neutral (Gray Scale)
 
-- `--gray-900: #111111;`
-- `--gray-800: #333333;`
-- `--gray-700: #666666;`
-- `--gray-600: #929292;`
+- `--gray-900: #090909;`
+- `--gray-800: #424242;`
+- `--gray-700: #454545;`
+- `--gray-600: #999999;`
 - `--gray-500: #bbbbbb;`
-- `--gray-400: #d7d7d7;`
+- `--gray-400: #C9CED9;`
 - `--gray-300: #eeeeee;`
 - `--gray-200: #dddddd;`
 - `--gray-50: #f7f7f7;`
@@ -36,25 +36,20 @@ Define all tokens as CSS custom properties in `:root`.
 
 ### Semantic (UI Meaning Colors)
 
-- `--color-success: #19973c;`
+- `--color-success: #00a170;`
 - `--color-error: #E24949;`
 - `--color-warning: #D15E00;`
-- `--color-info: #339CD5;`
+- `--color-info: #E2EDF8;`
 
 ### Pure
 
-- `--color-red: #e24949;`
+- `--color-red: #FF3D5B;`
 - `--color-black: #000000;`
 - `--color-white:#ffffff;`
 
-### BrandColor
-
-- `--color-mainbrand: #005CB9;`
-- `--color-secondarybrand: #15803D;`
-
 ### Optional Colors
 
-- `--state1: #339CD5;`
+- `--state1: #E2EDF8;`
 - `--state2: #0c8ce9;`
 - `--state3: #31BB48;`
 - `--state4: #F36D00;`
@@ -71,11 +66,11 @@ Define all tokens as CSS custom properties in `:root`.
 
 ### Font-Size
 
-- `--font-large: 24px;`
-- `--font-medium: 18px;`
-- `--font-primary: 16px;`
-- `--font-small: 14px;`
-- `--font-xsmall: 12px;`
+- `--font-large: 22px;`
+- `--font-medium: 16px;`
+- `--font-primary: 14px;`
+- `--font-small: 12px;`
+- `--font-xsmall: 10px;`
 
 ### Font-Weight
 

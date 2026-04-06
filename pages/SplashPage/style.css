@@ -1,0 +1,53 @@
+.splashBody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px;
+  gap: var(--spacing-8);
+  min-height: 344px;
+  justify-content: center;
+  background: #e2edf8;
+}
+
+.splashImgWrap {
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-4);
+}
+
+.splashImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.splashBrand {
+  font-size: var(--font-primary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-900);
+  line-height: var(--line-height-100);
+}
+
+.splashDesc {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-regular);
+  color: var(--gray-900);
+  line-height: var(--line-height-140);
+  text-align: center;
+}
+
+.splashLoadingRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-6);
+  margin-top: var(--spacing-12);
+}
+
+.splashLoadingText {
+  font-size: var(--font-xsmall);
+  font-weight: var(--font-weight-regular);
+  color: var(--gray-900);
+}

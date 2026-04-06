@@ -1,0 +1,51 @@
+.numPad {
+  display: grid;
+  grid-template-columns: repeat(3, 82px);
+  justify-content: center;
+  gap: var(--spacing-8);
+  padding: var(--spacing-12) var(--spacing-16) var(--spacing-16);
+  width: 100%;
+}
+
+.numPad-key {
+  width: 82px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius-8);
+  font-size: var(--font-xlarge);
+  font-weight: var(--font-weight-semibold);
+  font-family: inherit;
+  color: var(--gray-700);
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid #d5dbe6;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+  transition: background 0.1s, color 0.1s, box-shadow 0.1s, border-color 0.1s;
+  cursor: pointer;
+}
+.numPad-key:hover {
+  background: var(--secondary-500);
+  color: var(--color-white);
+  border: 1px solid var(--secondary-500);
+  box-shadow: none;
+}
+.numPad-key:active {
+  background: var(--secondary-500);
+  color: var(--color-white);
+  border: 1px solid var(--secondary-500);
+  box-shadow: none;
+}
+
+.numPad-key.is-text {
+  font-size: var(--font-primary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-700);
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid #d5dbe6;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+.numPad-key.is-text:hover {
+  background: var(--secondary-500);
+  color: var(--color-white);
+}
