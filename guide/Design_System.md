@@ -39,7 +39,7 @@ Define all tokens as CSS custom properties in `:root`.
 - `--color-success: #00a170;`
 - `--color-error: #E24949;`
 - `--color-warning: #D15E00;`
-- `--color-info: #E2EDF8;`
+- `--color-info: #E1EAF3;`
 
 ### Pure
 
@@ -49,7 +49,7 @@ Define all tokens as CSS custom properties in `:root`.
 
 ### Optional Colors
 
-- `--state1: #E2EDF8;`
+- `--state1: #E1EAF3;`
 - `--state2: #0c8ce9;`
 - `--state3: #31BB48;`
 - `--state4: #F36D00;`
@@ -70,7 +70,7 @@ Define all tokens as CSS custom properties in `:root`.
 - `--font-medium: 16px;`
 - `--font-primary: 14px;`
 - `--font-small: 12px;`
-- `--font-xsmall: 10px;`
+- `--font-xsmall: 11px;`
 
 ### Font-Weight
 

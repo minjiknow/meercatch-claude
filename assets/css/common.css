@@ -92,7 +92,7 @@
   --color-success: #00a170;
   --color-error: #E24949;
   --color-warning: #D15E00;
-  --color-info: #E2EDF8;
+  --color-info: #E1EAF3;
 
   /* Pure */
   --color-red: #FF3D5B;
@@ -100,7 +100,7 @@
   --color-white: #ffffff;
 
   /* State colors */
-  --state1: #E2EDF8;
+  --state1: #E1EAF3;
   --state2: #0c8ce9;
   --state3: #31BB48;
   --state4: #F36D00;
@@ -116,7 +116,7 @@
   --font-medium: 16px;
   --font-primary: 14px;
   --font-small: 12px;
-  --font-xsmall: 10px;
+  --font-xsmall: 11px;
 
   /* Font Weight */
   --font-weight-thin: 100;
@@ -274,7 +274,7 @@ button {
 .input {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-6);
+  gap: var(--spacing-8);
 }
 
 .inputLabel {
@@ -413,7 +413,7 @@ button {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   z-index: 100;
   display: none;
-  max-height: 200px;
+  max-height: 150px;
   overflow-y: auto;
 }
 .dropbox.is-open .dropbox-option {
@@ -444,6 +444,35 @@ button {
 }
 
 /* ============================================================
+   Scrollbar
+   ============================================================ */
+.c-scrollbar {
+  overflow-y: auto;
+}
+
+.c-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.c-scrollbar::-webkit-scrollbar-button {
+  display: none;
+}
+
+.c-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.c-scrollbar::-webkit-scrollbar-thumb {
+  background: #c9ced9;
+  border-radius: 10px;
+}
+
+.c-scrollbar-edge {
+  margin-right: -14px;
+  padding-right: 14px;
+}
+
+/* ============================================================
    Panel TitleBar Common
    ============================================================ */
 .panelTitleBar {
@@ -454,6 +483,8 @@ button {
   background: #dfe5f1;
   border-bottom: 1px solid #d1d8e5;
   height: 36px;
+  min-height: 36px;
+  flex-shrink: 0;
 }
 
 .panelTitleBar-appIcon {
@@ -519,8 +550,8 @@ button {
 .c-spinner {
   width: 20px;
   height: 20px;
-  border: 2px solid var(--gray-300);
-  border-top-color: var(--primary-500);
+  border: 3px solid var(--primary-500);
+  border-bottom-color: transparent;
   border-radius: var(--border-radius-full);
   animation: spin 0.8s linear infinite;
   display: inline-block;

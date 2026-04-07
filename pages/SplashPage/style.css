@@ -4,14 +4,14 @@
   align-items: center;
   padding: 32px 24px;
   gap: var(--spacing-8);
-  min-height: 344px;
+  min-height: calc(520px - 36px);
   justify-content: center;
-  background: #e2edf8;
+  background: #E1EAF3;
 }
 
 .splashImgWrap {
-  width: 96px;
-  height: 96px;
+  width: 140px;
+  height: 140px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -32,6 +32,7 @@
 }
 
 .splashDesc {
+  margin-top: 10px;
   font-size: var(--font-small);
   font-weight: var(--font-weight-regular);
   color: var(--gray-900);
@@ -41,10 +42,12 @@
 
 .splashLoadingRow {
   display: flex;
+  flex-direction: column;
   align-items: center;
   gap: var(--spacing-6);
-  margin-top: var(--spacing-12);
+  margin-top: 22px;
 }
+
 
 .splashLoadingText {
   font-size: var(--font-xsmall);

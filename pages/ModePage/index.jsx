@@ -57,7 +57,10 @@ export default function ModePage() {
                 type="button"
                 className={`btn is-primary w-full h-md${!selected ? ' is-disabled' : ''}`}
                 disabled={!selected}
-                onClick={() => selected && navigate('/pin')}
+                onClick={() => {
+                  if (!selected) return;
+                  navigate(selected === 'delegate' ? '/manager-register' : '/pin');
+                }}
               >
                 다음단계 -&gt;
               </button>

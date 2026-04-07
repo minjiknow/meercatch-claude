@@ -2,23 +2,30 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 520px;
-  background: #e2edf8;
+  min-height: unset;
+  height: 100%;
+  background: #E1EAF3;
+}
+
+@media (max-width: 1023px) {
+  .modeBody {
+    min-height: 0;
+  }
 }
 
 .modeCards {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--spacing-12);
-  padding: var(--spacing-16);
+  padding: var(--spacing-16) 20px;
 }
 
 .modeCard {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--spacing-8);
-  padding: var(--spacing-24) var(--spacing-16);
+  gap: var(--spacing-16);
+  padding: 40px 20px;
   border: 1.5px solid transparent;
   border-radius: var(--border-radius-8);
   background: rgba(255, 255, 255, 0.5);
@@ -67,6 +74,10 @@
   font-size: var(--font-small);
   color: var(--gray-600);
   line-height: var(--line-height-140);
+}
+
+.modeCard.is-selected .modeCard-desc {
+  color: #454545;
 }
 
 .modeFooter {

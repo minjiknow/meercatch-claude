@@ -1,0 +1,416 @@
+/* ── 일반 사용자 설정 ── */
+.dashSettings {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+  overflow-x: visible;
+}
+
+.dashSettings-profile,
+.dashSettings-row {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+}
+
+.dashSettings-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dashSettings-avatar {
+  width: 40.8px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.dashSettings-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dashSettings-profileInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+  min-width: 0;
+}
+
+.dashSettings-name {
+  font-size: var(--font-primary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-900);
+  line-height: var(--line-height-120);
+}
+
+.dashSettings-role {
+  font-size: var(--font-xsmall);
+  color: var(--color-black);
+  font-weight: 300;
+}
+
+.dashSettings-serverBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56.15px;
+  height: 20px;
+  padding: 0;
+  border: 0.5px solid #999999;
+  border-radius: 6px;
+  background: transparent;
+  font-size: var(--font-xsmall);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--secondary-500);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dashSettings-group {
+  padding: 0;
+  border-bottom: 0.5px solid var(--gray-300);
+}
+
+.dashSettings-group:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.dashSettings-profileGroup {
+  padding-bottom: 0;
+}
+
+.dashSettings-group:last-child {
+  border-bottom: none;
+}
+
+.dashSettings-groupTitle {
+  font-size: 12px;
+  font-weight: 400;
+  color: #454545;
+  margin-bottom: 10px;
+}
+
+.dashSettings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dashSettings-row + .dashSettings-row {
+  margin-top: 2px;
+}
+
+.dashSettings-managerRow {
+  justify-content: flex-start;
+}
+
+.dashSettings-managerDesc {
+  font-size: var(--font-small);
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--color-black);
+}
+
+.dashSettings-infoRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.dashSettings-infoValue {
+  font-size: var(--font-xsmall);
+  font-weight: 300;
+  color: var(--color-black);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dashSettings-updateBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 4px;
+  background: var(--secondary-500);
+  color: var(--color-white);
+  font-size: var(--font-xsmall);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.dashSettings-rowInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+  min-width: 0;
+}
+
+.dashSettings-rowLabel {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-medium);
+  color: var(--gray-900);
+  line-height: var(--line-height-120);
+}
+
+.dashSettings-rowDesc {
+  font-size: var(--font-xsmall);
+  color: var(--color-black);
+  font-weight: 300;
+}
+
+/* 토글 스위치 */
+.dashSettings-toggle {
+  position: relative;
+  width: 40.68px;
+  height: 22px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.dashSettings-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.dashSettings-toggleSlider {
+  position: absolute;
+  inset: 0;
+  background: var(--gray-400);
+  border-radius: 999px;
+  transition: background 0.2s;
+}
+
+.dashSettings-toggleSlider::before {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 2px;
+  top: 0;
+  background: var(--color-white);
+  border: 0.5px solid #ddd;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.dashSettings-toggle input:checked + .dashSettings-toggleSlider {
+  width: 40.68px;
+  background: var(--secondary-500);
+}
+
+.dashSettings-toggle input:checked + .dashSettings-toggleSlider::before {
+  transform: translateX(18.68px);
+}
+
+/* 횟수 선택 드롭다운 */
+.dashSettings-selectBox {
+  position: relative;
+  width: 72px;
+  cursor: pointer;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.dashSettings-selectBox.is-open {
+  z-index: 30;
+}
+
+.dashSettings-selectBox .dropbox-toggle {
+  height: 26px;
+  padding: 0 8px;
+  border: 0.5px solid var(--gray-400);
+  background: var(--color-white);
+}
+
+.dashSettings-selectBox .selected-text {
+  font-size: var(--font-xsmall);
+  font-weight: var(--font-weight-medium);
+  color: var(--gray-900);
+}
+
+.dashSettings-selectBox .dropbox-arrow {
+  width: 12px;
+  height: 12px;
+  color: var(--gray-600);
+}
+
+.dashSettings-selectBox .dropbox-option {
+  top: calc(100% + 2px);
+  z-index: 40;
+}
+
+.dashSettings-selectBox .option-text {
+  padding: 6px 8px;
+  font-size: var(--font-xsmall);
+}
+
+/* ── 매니저 설정 ── */
+.mgrSettings {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.mgrSettings-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border-bottom: 0.5px solid #C1C9DA;
+}
+
+.mgrSettings-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #6d5aed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mgrSettings-avatar img {
+  width: 20px;
+  height: 20px;
+  filter: invert(1);
+  opacity: 0.9;
+}
+
+.mgrSettings-profileInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.mgrSettings-name {
+  font-size: var(--font-primary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-900);
+  line-height: var(--line-height-120);
+}
+
+.mgrSettings-role {
+  font-size: var(--font-xsmall);
+  color: var(--gray-600);
+  margin-top: 2px;
+}
+
+.mgrSettings-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #6d5aed;
+  color: #ffffff;
+  font-size: var(--font-xsmall);
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.mgrSettings-section {
+  padding: 14px;
+  border-bottom: 0.5px solid #C1C9DA;
+}
+
+.mgrSettings-section:last-child {
+  border-bottom: none;
+}
+
+.mgrSettings-sectionTitle {
+  font-size: var(--font-xsmall);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-600);
+  margin-bottom: 10px;
+}
+
+.mgrSettings-card {
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: var(--border-radius-8);
+  padding: 12px 14px;
+}
+
+.mgrSettings-cardText {
+  font-size: var(--font-small);
+  color: var(--gray-800);
+  line-height: 1.6;
+}
+
+.mgrSettings-infoList {
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: var(--border-radius-8);
+  overflow: hidden;
+}
+
+.mgrSettings-infoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-bottom: 0.5px solid rgba(0, 0, 0, 0.06);
+}
+
+.mgrSettings-infoRow:last-child {
+  border-bottom: none;
+}
+
+.mgrSettings-infoLeft {
+  flex: 1;
+  min-width: 0;
+}
+
+.mgrSettings-infoLabel {
+  font-size: var(--font-small);
+  font-weight: var(--font-weight-semibold);
+  color: var(--gray-900);
+  line-height: var(--line-height-120);
+}
+
+.mgrSettings-infoDesc {
+  font-size: var(--font-xsmall);
+  color: var(--gray-600);
+  margin-top: 2px;
+}
+
+.mgrSettings-infoRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.mgrSettings-infoValue {
+  font-size: var(--font-xsmall);
+  color: var(--gray-600);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.mgrSettings-updateBtn {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--border-radius-4);
+  background: #6d5aed;
+  color: #ffffff;
+  font-size: var(--font-xsmall);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+}

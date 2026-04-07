@@ -1,0 +1,87 @@
+.mgrRegBody {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex: 1;
+  min-height: unset;
+  background: #E1EAF3;
+}
+
+.mgrRegHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  padding: var(--spacing-16) var(--spacing-16) var(--spacing-8);
+}
+
+.mgrRegBack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--border-radius-8);
+  color: var(--gray-700);
+  flex-shrink: 0;
+  transition: background 0.15s;
+}
+
+.mgrRegBack:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.mgrRegContent {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+.mgrRegContent.is-dropdown-open {
+  overflow: visible;
+  z-index: 20;
+}
+
+.mgrRegForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+  padding: var(--spacing-16);
+  margin: 0 16px;
+  background: var(--color-white);
+  border: 1px solid transparent;
+  border-radius: var(--border-radius-8);
+}
+
+.mgrRegRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--spacing-8);
+}
+
+.mgrRegRowItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-8);
+}
+
+.mgrRegRowLabel {
+  font-size: var(--font-xsmall);
+  color: var(--gray-600);
+  text-align: center;
+}
+
+.mgrRegDropbox .dropbox-toggle {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.mgrRegNumber {
+  text-align: left;
+}
+
+@media (max-width: 1023px) {
+  .mgrRegBody {
+    min-height: 0;
+  }
+}

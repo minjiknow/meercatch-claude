@@ -7,12 +7,31 @@
   max-width: 100%;
 }
 
+.windowFrame.is-overflow-visible {
+  overflow: visible;
+}
+
 .windowFrame.is-md {
   width: 520px;
+  aspect-ratio: 1 / 1;
 }
 
 .windowFrame.is-md .windowFrame-body {
-  min-height: 520px;
+  height: calc(520px - 36px);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1023px) {
+  .windowFrame.is-md {
+    height: 100svh;
+    min-height: unset;
+  }
+
+  .windowFrame.is-md .windowFrame-body {
+    min-height: unset;
+    height: calc(100svh - 36px);
+  }
 }
 
 /* ── 타이틀바 ── */
@@ -52,4 +71,8 @@
 /* ── 바디 ── */
 .windowFrame-body {
   overflow: hidden;
+}
+
+.windowFrame-body.is-overflow-visible {
+  overflow: visible;
 }

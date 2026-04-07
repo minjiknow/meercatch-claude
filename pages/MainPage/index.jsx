@@ -16,7 +16,6 @@ const TABS = [
 
 export default function MainPage() {
   const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState(TABS[0].id);
   const [pin, setPin] = useState([]);
   const [isSuccess, setIsSuccess] = useState(false);
 
@@ -45,6 +44,10 @@ export default function MainPage() {
     setIsSuccess(false);
   };
 
+  const handleSettingsClick = () => {
+    navigate('/dashboard', { state: { openSettings: true } });
+  };
+
   return (
     <DesktopLayout>
       <div className="mainPanelWrap">
@@ -63,15 +66,15 @@ export default function MainPage() {
                 <button
                   key={tab.id}
                   type="button"
-                  className={`mainPanel-tab${activeTab === tab.id ? ' is-active' : ''}`}
-                  onClick={() => setActiveTab(tab.id)}
+                  className="mainPanel-tab"
+                  disabled
                 >
                   <span>{tab.label}</span>
                   <span className="mainPanel-tabChip">{tab.count}</span>
                 </button>
               ))}
             </div>
-            <button type="button" className="mainPanel-settingBtn" aria-label="설정">
+            <button type="button" className="settingBtn" aria-label="설정" onClick={handleSettingsClick}>
               <span>설정</span>
               <img src={settingIconSrc} alt="" aria-hidden="true" />
             </button>
