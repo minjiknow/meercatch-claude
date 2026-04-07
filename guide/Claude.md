@@ -16,7 +16,7 @@
 - Mobile First 방식
 - 기준:
     - Mobile: 380px
-    - Tablet: 860px
+    - Tablet: 1280px
     - Desktop: 콘텐츠 영역 고정 너비 520px / 380px (배경은 100% 채움)
 - media query는 width 기준 사용
 
@@ -37,8 +37,8 @@
 
     /components/컴포넌트명/
 
-        index.jsx
-        style.css
+          index.jsx
+          style.css
 
 - 공통 경로
   /assets/css/common.css
